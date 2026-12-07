@@ -111,7 +111,7 @@ jobs:
         uses: actions/upload-artifact@main
         with:
           name: com.jekjean.launcher.slimmed-${{ matrix.platform_name }}.ipa
-          path: artifacts/com.jekjean.store.slimmed-*-${{ matrix.platform_name }}.ipa
+          path: artifacts/com.jekjean.launcher.slimmed-*-${{ matrix.platform_name }}.ipa
 
       - name: Upload slimmed tipa
         uses: actions/upload-artifact@main
