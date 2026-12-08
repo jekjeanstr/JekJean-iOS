@@ -83,6 +83,7 @@ jobs:
         run: |
           export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
           brew install make cmake ldid dpkg openjdk@8
+          sudo ln -sfn $(brew --prefix)/opt/openjdk@8/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-8.jdk
 
       - name: Build for ${{ matrix.platform_name }}
         run: |
