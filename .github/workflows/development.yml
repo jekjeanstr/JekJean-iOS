@@ -124,7 +124,7 @@ jobs:
       - name: Upload slimmed tipa
         uses: actions/upload-artifact@main
         with:
-          name: com.jekjean.launcher-${{ matrix.platform_name }}-trollstore.tipa
+          name: com.jekjean.launcher.slimmed-${{ matrix.platform_name }}-trollstore.tipa
           path: artifacts/com.jekjean.launcher.slimmed-*-${{ matrix.platform_name }}-trollstore.tipa
 
       - name: Upload PojavLauncher.dSYM
