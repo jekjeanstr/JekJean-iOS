@@ -82,11 +82,13 @@ jobs:
       - name: Install build dependencies
         run: |
           export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
-          brew install make cmake ldid dpkg
+          brew install make cmake ldid dpkg openjdk@8
 
       - name: Build for ${{ matrix.platform_name }}
         run: |
           export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+          export JAVA_HOME="/usr/local/opt/openjdk@8/libexec/openjdk.jdk/Contents/Home"
+          export PATH="$JAVA_HOME/bin:$PATH"
           export SLIMMED=1
           if [ "${{ matrix.platform_name }}" == "ios" ]; then
             # Build ipa and tipa for iOS
